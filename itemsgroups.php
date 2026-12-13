@@ -156,7 +156,7 @@ $layout_icons = [
 			<td class="itg-count"><?php echo $item_count; ?> <?php echo $item_count !== 1 ? $i18n_m('itg_lang_Items_Short') : $i18n_m('itg_lang_Item_Short'); ?></td>
 			<td><span class="itg-layout"><?php echo $layout_icon; ?><?php echo $layout_lbl; ?></span></td>
 			<td class="itg-actions" style="text-align:center;">
-				<a class="itg-btn itg-btn-edit" href="<?php echo $editUrl; ?>" title="<?php echo $i18n_m('itg_lang_Edit'); ?>"><svg xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;" width="14" height="14" viewBox="0 0 16 16"><rect width="16" height="16" fill="none"/><path fill="#fff" d="M10.529 1.764a2.621 2.621 0 1 1 3.707 3.707l-.779.779L9.75 2.543zM9.043 3.25L2.657 9.636a2.96 2.96 0 0 0-.772 1.354l-.87 3.386a.5.5 0 0 0 .61.608l3.385-.869a2.95 2.95 0 0 0 1.354-.772l6.386-6.386z"/></svg></a>
+				<a class="itg-btn itg-btn-edit" href="<?php echo $editUrl; ?>" title="<?php echo $i18n_m('itg_lang_Edit'); ?>"><svg xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;" width="18" height="18" viewBox="0 0 16 16"><rect width="16" height="16" fill="none"/><path fill="#fff" d="M10.529 1.764a2.621 2.621 0 1 1 3.707 3.707l-.779.779L9.75 2.543zM9.043 3.25L2.657 9.636a2.96 2.96 0 0 0-.772 1.354l-.87 3.386a.5.5 0 0 0 .61.608l3.385-.869a2.95 2.95 0 0 0 1.354-.772l6.386-6.386z"/></svg></a>
 			</td>
 		</tr>
 		<?php endforeach; ?>
